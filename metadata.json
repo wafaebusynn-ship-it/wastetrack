@@ -1,0 +1,6 @@
+{
+  "name": "WasteTrack",
+  "description": "Industrial waste management SaaS platform for tracking waste generation, storage, collection, treatment, compliance documentation, contracts, and environmental performance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
